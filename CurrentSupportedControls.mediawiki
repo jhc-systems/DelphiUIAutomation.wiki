@@ -1,0 +1,12 @@
+The currently supported controls are ...
+
+*TButton
+*TCheckBox
+*TComboBox
+*TEditBox
+*TRadioButton
+*TStatusBar
+*TStringGrid
+*TPageControl
+*TTab
+*TTextBox
