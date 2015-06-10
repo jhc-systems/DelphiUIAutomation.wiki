@@ -1,16 +1,18 @@
 The currently supported controls are ...
 
-*TButton
-*TCheckBox
-*TComboBox
-*TEditBox
-*TRadioButton
-*TStatusBar
-*TStringGrid (using an extended TStringGrid control that implements UIAutomation patterns)
-*TPageControl
-*TTab
-*TTextBox
+#TButton
+#TCheckBox
+#TComboBox
+#TEditBox
+#TRadioButton
+#TStatusBar
+#TStringGrid (using an extended TStringGrid control that implements UIAutomation patterns)
+##TStringGridItem
+#TPageControl
+#TTab
+##TTabItem
+#TTextBox
 
-# TStringGrid
+
 
 
