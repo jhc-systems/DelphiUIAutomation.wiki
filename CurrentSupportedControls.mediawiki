@@ -6,7 +6,11 @@ The currently supported controls are ...
 *TEditBox
 *TRadioButton
 *TStatusBar
-*TStringGrid
+*TStringGrid (using an extended TStringGrid control that implements UIAutomation patterns)
 *TPageControl
 *TTab
 *TTextBox
+
+# TStringGrid
+
+
