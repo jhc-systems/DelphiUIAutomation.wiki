@@ -1,12 +1,7 @@
 The currently supported controls are ...
 
 * [[TAutomationButton|TButton]]
-* TCheckBox (TAutomationCheckBox/IAutomationCheckBox)
-
--- Toggle
--- ToggleState
--- Focus
-
+* [[TAutomationCheckBox|TCheckBox]]
 * TComboBox (TAutomationComboBox/IAutomationComboBox)
 
 -- Text - Gets the text associated with the ComboBox
