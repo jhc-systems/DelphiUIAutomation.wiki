@@ -2,10 +2,7 @@ The currently supported controls are ...
 
 * [[TAutomationButton|TButton]]
 * [[TAutomationCheckBox|TCheckBox]]
-* TComboBox (TAutomationComboBox/IAutomationComboBox)
-
--- Text - Gets the text associated with the ComboBox
-
+* [[TAutomationComboBox|TComboBox]]
 * TEditBox
 * TRadioButton
 * TStatusBar
