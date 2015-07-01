@@ -1,0 +1,3 @@
+ (TAutomationPanel/Pane)
+
+* Bounding Rectangle
