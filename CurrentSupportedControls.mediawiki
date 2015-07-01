@@ -1,15 +1,16 @@
 The currently supported controls are ...
 
-* [[TAutomationButton|TButton]]
-* [[TAutomationCheckBox|TCheckBox]]
-* [[TAutomationComboBox|TComboBox]]
-* TEditBox
-* TRadioButton
-* TStatusBar
-* [[TAutomationStringGrid|TStringGrid]]
-* TPageControl
-* TTab
-* TTextBox
+* [[TAutomationButton|Button]]
+* [[TAutomationCheckBox|CheckBox]]
+* [[TAutomationComboBox|ComboBox]]
+* EditBox
+* RadioButton
+* StatusBar
+* [[TAutomationStringGrid|StringGrid]]
+* PageControl
+* Tab
+* TextBox
+* [[TAutomationPanel|Pane]]
 
 
 
