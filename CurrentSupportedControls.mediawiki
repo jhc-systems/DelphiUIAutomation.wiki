@@ -1,4 +1,4 @@
-The currently supported controls are ...
+The currently supported controls/elements are ...
 
 * [[TAutomationButton|Button]]
 * [[TAutomationCheckBox|CheckBox]]
@@ -11,6 +11,7 @@ The currently supported controls are ...
 * Tab
 * TextBox
 * [[TAutomationPanel|Pane]]
+* [[TAutomationWindow|Window]]
 
 
 
