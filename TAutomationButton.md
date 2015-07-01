@@ -1,4 +1,4 @@
- (TAutomationButton/TAutomationButton)
+ (TAutomationButton/Button)
 
 * Click
 * Focus
